@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Resumen de JSON y Ejemplos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Resumen de JSON y Varios Ejemplos</h1>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main class="card">
+
+        <section id="que-es">
+          <h2>¿Qué es JSON?</h2>
+          <p>JSON (<strong>JavaScript Object Notation</strong>) es un formato de almacenamiento e intercambio de datos que utiliza una estructura de <strong>clave-valor</strong>. Permite representar información de manera legible tanto para humanos como para máquinas.</p>
+          <p>Se basa en la sintaxis de los objetos de JavaScript, pero es compatible con múltiples lenguajes como Python, PHP, Java, C#, entre otros. Su estructura se compone de <code>{}</code> para objetos y <code>[]</code> para arreglos, y puede contener cadenas de texto, números, booleanos, null u otros objetos anidados.</p>
+        </section>
+
+        <section id="usos" style="margin-top:18px">
+          <h2>¿Para qué sirve JSON?</h2>
+          <p>JSON se utiliza en el desarrollo web y en aplicaciones móviles para intercambiar datos de manera eficiente entre el <strong>cliente</strong> y el <strong>servidor</strong>. También se emplea en la configuración de software y en bases de datos NoSQL como MongoDB.</p>
+
+          <h3>Ventajas principales</h3>
+          <ul>
+            <li>Formato ligero y de fácil lectura.</li>
+            <li>Compatible con múltiples lenguajes de programación.</li>
+            <li>Fácil de manipular y acceder a sus datos.</li>
+            <li>Transferencia rápida de información en redes.</li>
+          </ul>
+        </section>
+
+        <section id="tipos-datos" style="margin-top:18px">
+          <h2>Tipos de datos en JSON</h2>
+          <ul>
+            <li><strong>Números:</strong> enteros y decimales (<code>3</code>, <code>4.5</code>).</li>
+            <li><strong>Strings:</strong> secuencias de caracteres entre comillas dobles (<code>"Hola"</code>).</li>
+            <li><strong>Booleanos:</strong> <code>true</code> o <code>false</code>.</li>
+            <li><strong>Objetos:</strong> colecciones de pares clave/valor (<code>{"clave":"valor"}</code>).</li>
+            <li><strong>Arrays:</strong> listas de elementos de cualquier tipo (<code>[1,2,3]</code>).</li>
+            <li><strong>Null:</strong> valor especial que representa vacío (<code>null</code>).</li>
+          </ul>
+        </section>
+
+        <section id="ejemplos" style="margin-top:18px">
+          <h2>Ejemplos prácticos de JSON</h2>
+
+          <h3>1. Usuario</h3>
+          <pre><code>{
+  "nombre": "Roberto",
+  "edad": 22,
+  "activo": true
+}</code></pre>
+
+          <h3>2. Lista de productos</h3>
+          <pre><code>{
+  "productos": [
+    {"id": 1, "nombre": "Laptop", "precio": 850.50},
+    {"id": 2, "nombre": "Mouse", "precio": 15.99}
+  ]
+}</code></pre>
+
+          <h3>3. JSON anidado</h3>
+          <pre><code>{
+  "empresa": "TechStore",
+  "direccion": {
+    "calle": "Av. Principal",
+    "ciudad": "Santo Domingo",
+    "pais": "República Dominicana"
+  }
+}</code></pre>
+
+          <h3>4. Uso de JSON en JavaScript</h3>
+          <pre><code>fetch("https://api.ejemplo.com/usuarios")
+  .then(res => res.json())
+  .then(datos => {
+    console.log(datos);
+  });</code></pre>
+
+          <h3>5. Crear un objeto JSON en JavaScript</h3>
+          <pre><code>const persona = {
+  nombre: "Carlos",
+  edad: 30,
+  casado: false
+};
+console.log(persona.nombre);</code></pre>
+
+        </section>
+
+        <section id="json-vs-xml" style="margin-top:18px">
+          <h2>JSON vs XML</h2>
+          <p>Aunque XML fue durante mucho tiempo el estándar de intercambio de datos, JSON lo ha reemplazado en gran medida por su simplicidad y eficiencia.</p>
+          <ul>
+            <li>JSON es más ligero y requiere menos texto.</li>
+            <li>Fácil de manipular y procesar en JavaScript.</li>
+            <li>Compatible con múltiples lenguajes sin librerías adicionales.</li>
+            <li>Permite estructuras claras y legibles para humanos y máquinas.</li>
+          </ul>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+ <script src="script.js"></script>
+</body>
+</html>
